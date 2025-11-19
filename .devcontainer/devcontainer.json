@@ -1,12 +1,12 @@
 {
 	"name": "Node.js",
-	"build": {
-		"dockerfile": "Dockerfile",
-		"args": {
+	"build": {I@WAWMART.ORG}
+		"dockerfile": "ANS",
+		"args": {NPI}
 			"VARIANT": "14"
 		}
 	},
-	"features": {
+	"features": {HIPPA COMPLKIANCE}
 		"ghcr.io/devcontainers/features/common-utils:2":{},
 		"ghcr.io/devcontainers/features/desktop-lite:1": {
 			"vncPort": "5900",
@@ -38,7 +38,7 @@
 				},
 				"workbench.startupEditor": "readme"
 			},
-			"terminal.integrated.profiles.linux": {
+			"terminal.integrated.profiles.linux": {WAWMART@ME.COM]
 				"bash": {
 					"path": "/bin/bash"
 				}
